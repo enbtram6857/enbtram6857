@@ -8,34 +8,43 @@
 
 </div>
 
+<p>
 I'm a lead game developer with over 10 years of experience developing games across mobile, web, and desktop using Unity, Unreal Engine, and Three.js. I specialize in gameplay engineering, system design, multiplayer development, and AI integration.
+</p>
 
-Currently, I'm working as a project manager for <a href="https://kittyhome.org">KittyHome</a> while leading development for <a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">OhTanks</a>, an MMO P2E game.
+<p>
+Currently, I'm independently developing and managing <a href="https://sillyhub.fun">Silly Hub</a>, a web platform featuring funny interactive meme-style games. I handle the entire process, from concept and design to development, launch, and product management.
+</p>
 
-Recently, I also participated in developing <a href="https://greenkeep.org">Greenkeep</a>, a multiplayer strategy game, and independently developed and launched <a href="https://sillyhub.fun">Silly Hub</a>, a platform featuring funny interactive meme-style games.
+<p>
+My recent projects include <a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">OhTanks</a>, an MMO P2E game, and <a href="https://greenkeep.org">Greenkeep</a>, a multiplayer strategy game, where I contributed to game development.
+</p>
 
-I'm passionate about creating engaging products, exploring new technologies, and bringing ambitious ideas to life.
+<p>
+I'm passionate about creating engaging products, exploring new technologies, and turning creative ideas into real-world experiences.
+</p>
 
-# My Current Work - "OhTanks" MMO P2E Game
+# My Current Work - "Silly Hub"
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">
-    <img src="https://img.youtube.com/vi/tEthzPg1UBQ/maxresdefault.jpg" width="80%" />
+  <a href="https://sillyhub.fun">
+    <img src="https://i.postimg.cc/4d8Hq9zW/1.png" width="80%" alt="Silly Hub"/>
   </a>
+  
 </div>
 
 # Recent Projects
 
 <div align="center">
 
-### 🌱 Greenkeep
+### Greenkeep
 <a href="https://greenkeep.org">
-  <img src="https://greenkeep.org/og-image.png" width="80%" alt="Greenkeep Game"/>
+  <img src="https://i.postimg.cc/vHxx2DD2/2.png" width="80%" alt="Greenkeep Game"/>
 </a>
 
-### 😂 Silly Hub
-<a href="https://sillyhub.fun">
-  <img src="https://sillyhub.fun/_next/image?url=%2Fgames%2Frocketnomics%2Fthumbnail.png" width="80%" alt="Silly Hub"/>
+### OhTanks
+<a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">
+  <img src="https://img.youtube.com/vi/tEthzPg1UBQ/maxresdefault.jpg" width="80%" />
 </a>
 
 </div>
