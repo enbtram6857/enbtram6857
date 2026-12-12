@@ -35,7 +35,7 @@ I'm passionate about creating engaging products, exploring new technologies, and
 
 ### 😂 Silly Hub
 <a href="https://sillyhub.fun">
-  <img src="https://sillyhub.fun/og-image.png" width="80%" alt="Silly Hub"/>
+  <img src="https://sillyhub.fun/_next/image?url=%2Fgames%2Frocketnomics%2Fthumbnail.png" width="80%" alt="Silly Hub"/>
 </a>
 
 </div>
