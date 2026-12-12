@@ -35,16 +35,21 @@ I'm passionate about creating engaging products, exploring new technologies, and
 
 # Recent Projects
 
-<div align="center">
-
-### Greenkeep
-<a href="https://greenkeep.org">
-  <img src="https://i.postimg.cc/vHxx2DD2/2.png" width="80%" alt="Greenkeep Game"/>
-</a>
-
-### OhTanks
-<a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">
-  <img src="https://img.youtube.com/vi/tEthzPg1UBQ/maxresdefault.jpg" width="80%" />
-</a>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>Greenkeep</h3>
+      <a href="https://greenkeep.org">
+        <img src="https://i.postimg.cc/vHxx2DD2/2.png" width="100%" alt="Greenkeep Game"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <h3>OhTanks</h3>
+      <a href="https://www.youtube.com/watch?v=tEthzPg1UBQ">
+        <img src="https://img.youtube.com/vi/tEthzPg1UBQ/maxresdefault.jpg" width="100%" alt="OhTanks Game"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
