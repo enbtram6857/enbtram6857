@@ -28,7 +28,7 @@ I'm passionate about creating engaging products, exploring new technologies, and
 
 <div align="center">
   <a href="https://sillyhub.fun">
-    <img src="https://i.postimg.cc/4d8Hq9zW/1.png" width="80%" alt="Silly Hub"/>
+    <img src="https://i.postimg.cc/0jDKt2Cm/sillyhub.png" width="80%" alt="Silly Hub"/>
   </a>
   
 </div>
